@@ -35,6 +35,3 @@ tuning grid) were made after part of the validation results had been seen; later
 | `analysis.py` | All tables, figures, naive and harmonic baselines, Wilcoxon and Diebold–Mariano tests on common test windows |
 | `obs_ioc_koli.py` | Download and quality control of the IOC observations |
 | `run_all.py` | Job runner: `python src/run_all.py worker` (resumable, several workers in parallel), `python src/run_all.py status` |
-
-Earlier versions (the series of the first submission and the experiments on it) were removed from the working
-tree and remain in the git history.
