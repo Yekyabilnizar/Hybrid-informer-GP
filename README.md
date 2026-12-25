@@ -18,7 +18,6 @@ tuning grid) were made after part of the validation results had been seen; later
 |---|---|
 | `notebooks/Kajian_Empiris_GPprior_revised.ipynb` | **Full pipeline**: data exploration, GP formulation and pseudocode, protocol, all experiments (resumable, Colab-ready), comparison methods, statistical tests, sensitivity analyses, cost and diagnostics. [Open in Colab](https://colab.research.google.com/github/Yekyabilnizar/informergp-sea-level-forecasting/blob/main/notebooks/Kajian_Empiris_GPprior_revised.ipynb) |
 | `notebooks/Extra_baselines.ipynb` | Additional comparison methods requested by Reviewer A (probabilistic LSTM, DeepAR-style LSTM, GRU, DLinear, GP regression, SARIMA), one method at a time. [Open in Colab](https://colab.research.google.com/github/Yekyabilnizar/informergp-sea-level-forecasting/blob/main/notebooks/Extra_baselines.ipynb) |
-| `notebooks/Kajian_Empiris_GPprior_original.ipynb` | Original notebook of the first submission, unchanged, as a record |
 
 ## Code (`src/`)
 
