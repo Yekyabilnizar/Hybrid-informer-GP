@@ -36,21 +36,5 @@ tuning grid) were made after part of the validation results had been seen; later
 | `obs_ioc_koli.py` | Download and quality control of the IOC observations |
 | `run_all.py` | Job runner: `python src/run_all.py worker` (resumable, several workers in parallel), `python src/run_all.py status` |
 
-## Reproduce
-
-Run from the top folder of the repository (Python 3.9–3.12):
-
-```bash
-pip install -r requirements.txt
-python app.py                 # all experiments, then tables, tests and figures
-```
-
-`python app.py --workers 4` runs up to four jobs at the same time, `python app.py --status` shows progress, and
-`python app.py --analysis` recomputes only the tables and figures from finished results. An interrupted run
-continues where it stopped when `app.py` is started again.
-
-Results are in `results/obs/` (`tune.jsonl`, `final/`, `extra/`, `curves/`, `analysis/`, `figures/`).
-`results/obs/archive_150ep/` holds the validation results of the earlier 150-epoch setting (protocol amendments 1–5).
-
 Earlier versions (the series of the first submission and the experiments on it) were removed from the working
 tree and remain in the git history.
