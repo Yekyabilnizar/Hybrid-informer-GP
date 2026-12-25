@@ -1,7 +1,7 @@
 # InformerGP for Probabilistic Sea Level Forecasting (Tanjung Priok)
 
-Code, data and experiment logs for the IJAIN manuscript *A Hybrid Informer–Gaussian Process Framework for
-Sea Level Forecasting at Tanjung Priok* (revision).
+Code *A Hybrid Informer–Gaussian Process Framework for
+Sea Level Forecasting at Tanjung Priok*
 
 ## Data (full year 2025, hourly)
 
